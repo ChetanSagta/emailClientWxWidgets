@@ -1,0 +1,27 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-g",
+      "-Wall",
+      "-Werror",
+      "-pedantic",
+      "-Wshadow",
+      "-std=c++14",
+      "-I/usr/lib/x86_64-linux-gnu/wx/include/gtk3-unicode-3.2",
+      "-I/usr/include/wx-3.2",
+      "-D_FILE_OFFSET_BITS=64",
+      "-DWXUSINGDLL",
+      "-D__WXGTK__",
+      "-pthread",
+      "-I/usr/include/wx-3.2",
+      "-c",
+      "-o",
+      "build/main.o",
+      "src/main.cpp"
+    ],
+    "directory": "/home/chetan/Code/wxWidgetsTuts",
+    "file": "/home/chetan/Code/wxWidgetsTuts/src/main.cpp",
+    "output": "/home/chetan/Code/wxWidgetsTuts/build/main.o"
+  }
+]
